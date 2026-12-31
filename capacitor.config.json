@@ -1,0 +1,9 @@
+{
+  "appId": "com.stokgudang.stockmate",
+  "appName": "StockMate",
+  "webDir": "www",
+  "server": {
+    "url": "https://stokgudang.pythonanywhere.com",
+    "cleartext": false
+  }
+}
